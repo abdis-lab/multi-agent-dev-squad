@@ -1,0 +1,10 @@
+[project]
+name = "multi-agent-dev-squad"
+version = "0.1.0"
+description = "Spec, Coder and QA agents that iterate until a sandboxed pytest suite passes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["openai>=1.40", "pydantic>=2.6", "streamlit>=1.36", "python-dotenv>=1.0", "pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
